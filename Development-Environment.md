@@ -16,3 +16,17 @@ Preferences / Settings - User
 > 		"__pycache__"
 > 	],
 > }
+
+Preferences / Settings - More / Syntax Specific - User
+> {
+> 	"translate_tabs_to_spaces": true,
+> 	"pep8_ignore":
+> 	[
+> 		"E501",
+> 		"E309",
+> 		"E301",
+> 		"E302",
+> 		"E303",
+> 		"E261"
+> 	],
+> }
